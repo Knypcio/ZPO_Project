@@ -1,0 +1,17 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.zip
+
+good/
+defect/
+
+results/*
+!results/fine_tuning_best.pth
+
+*.onnx
+!model_fine_tuning.onnx
+
+masking.py
+mask_test.py
